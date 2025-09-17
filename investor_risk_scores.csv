@@ -1,0 +1,4 @@
+CustomerID,Age,Income,Experience,Preference,AgeBand,IncomeBand,ExperienceBand,PreferenceBand,RiskScore,RiskBand,RiskLabel
+CUST_00001,28,23000,Beginner,High,High,Low,Low,High,0.6,Medium,Risk Neutral
+CUST_00002,47,42000,Intermediate,Medium,Medium,Medium,Medium,Medium,0.5,Medium,Risk Neutral
+CUST_00003,62,90000,Advanced,20,High,High,High,Low,0.7,High,Risk Lover
